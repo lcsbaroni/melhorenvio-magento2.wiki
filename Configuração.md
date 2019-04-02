@@ -21,7 +21,11 @@ Agência onde o produto vai despachado
 
 # Regra de frete grátis
 Para utilizar o frete grátis, é preciso criar uma regra de preço de carrinho. Por exemplo com as condições abaixo:
-Subtotal  igual ou maior que  149,99  
-Estado da Entrega  é  São Paulo  
+
+Subtotal  igual ou maior que  149,99
+
+Estado da Entrega  é  São Paulo
+
 Aplicar ao Valor da Entrega - Sim
+
 Frete Grátis - Para entrega com itens correspondentes
